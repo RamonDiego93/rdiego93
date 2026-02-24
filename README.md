@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Ramon Diego ✌️
-An Data Scientist/Analyst with a background in Science and Technology and Enviromental Engineering.
+An Data Scientist/Analyst with a background in Science and Technology and Enviromental Engineer.
 
 Passionate about data analysis, research, and to solve complex problems.
 
